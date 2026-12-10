@@ -1,8 +1,10 @@
 package it.cope.thip.acquisti.ordineAC;
 
-import it.thera.thip.acquisti.ordineAC.OrdineAcquistoRigaPrm; //72801
+import it.thera.thip.acquisti.ordineAC.OrdineAcquistoRigaPrm;
 
 /**
+ * <p></p>
+ *
  * <p>
  * Company: Softre Solutions<br>
  * Author: Daniele Signoroni<br>
@@ -12,12 +14,10 @@ import it.thera.thip.acquisti.ordineAC.OrdineAcquistoRigaPrm; //72801
 /*
  * Revisions:
  * Number   Date        Owner    Description
- * 72801    10/12/2026  DSSOF3   Aggiunto l'attributo Prezzo speciale
+ * 72801    10/12/2026  DSSOF3   Prima stesura
  */
-
 public class YOrdineAcquistoRigaPrm extends OrdineAcquistoRigaPrm {
 
-    //72801 <
     private boolean iPrezzoSpeciale = false;
 
     public boolean getPrezzoSpeciale() {
@@ -28,5 +28,4 @@ public class YOrdineAcquistoRigaPrm extends OrdineAcquistoRigaPrm {
         iPrezzoSpeciale = prezzoSpeciale;
         setDirty();
     }
-    //72801 >
 }
