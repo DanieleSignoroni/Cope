@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<customization>
+	<formcustomization customizePosition="ELEMENT" customizeName="18" elementAD="CostoUnitario">
+		<!-- CUST_ADD </td> </tr> -->
+		<tr>
+			<td valign="top">
+				<checkbox classAD="PrezzoSpeciale" name="PrezzoSpeciale" />
+				<!-- CUST_START_REM -->
+			</td>
+		</tr>
+		<!-- CUST_END_REM -->
+	</formcustomization>
+</customization>

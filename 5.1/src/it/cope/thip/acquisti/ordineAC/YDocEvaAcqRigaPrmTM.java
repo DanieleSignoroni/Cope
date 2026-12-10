@@ -50,10 +50,8 @@ public class YDocEvaAcqRigaPrmTM extends DocEvaAcqRigaPrmTM{
 				+ DocumentoAcqRigaPrmTM.ID_ANNO_DOC + ", "
 				+ DocumentoAcqRigaPrmTM.ID_NUMERO_DOC + ", "
 				+ DocumentoAcqRigaPrmTM.ID_RIGA_DOC + ", "
-				//72801 <
 				+ YDocumentoAcqRigaPrmTM.CONTROLLATO + ", "
-				+ YDocumentoAcqRigaPrmTM.PREZZO_SPECIALE;
-				//72801 >
+				+ YDocumentoAcqRigaPrmTM.PREZZO_SPECIALE; //72801
 	}
 
 }

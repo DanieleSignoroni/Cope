@@ -42,11 +42,12 @@ Cliente Cope. Usa la skill `standard-panthera` per i meccanismi comuni Panthera/
 
 ## Javadoc e revisioni Java
 
-Per una nuova classe usa una breve descrizione e l'intestazione Javadoc con azienda, autore e data effettiva in formato `gg/mm/aaaa`. Segui il formato di `YDocEvaAcqRigaPrmTM.java`.
+Per la prima stesura di una classe usa la Javadoc iniziale senza descrizione della classe, seguita dal blocco `Revisions` con la dicitura `Prima stesura`. Sostituisci `72XXX` con il numero della fix e usa la data effettiva in formato `gg/mm/aaaa` in entrambi i blocchi. I marcatori delle modifiche si usano sulle classi esistenti.
 
 ```java
 /**
- * Descrizione della classe.
+ * <p></p>
+ *
  * <p>
  * Company: Softre Solutions<br>
  * Author: Daniele Signoroni<br>
@@ -56,13 +57,13 @@ Per una nuova classe usa una breve descrizione e l'intestazione Javadoc con azie
 /*
  * Revisions:
  * Number   Date        Owner    Description
- * <fix>    gg/mm/aaaa  DSSOF3   <descrizione>
+ * 72XXX    gg/mm/aaaa  DSSOF3   Prima stesura
  */
 ```
 
 Per una fix su una classe esistente conserva la Javadoc, l'autore originale e lo storico. Aggiungi al blocco `Revisions` numero assegnato, data, `DSSOF3` e una breve descrizione.
 
-Per marcare le modifiche Java usa il numero effettivo della fix al posto di `72XXX`.
+Per marcare le modifiche a una classe esistente usa il numero effettivo della fix al posto di `72XXX`.
 
 - Per una singola riga aggiunta o modificata, anche un import, aggiungi `//72XXX` in coda.
 - Per più righe consecutive, metti `//72XXX <` sulla riga prima del blocco e `//72XXX >` sulla riga dopo.
