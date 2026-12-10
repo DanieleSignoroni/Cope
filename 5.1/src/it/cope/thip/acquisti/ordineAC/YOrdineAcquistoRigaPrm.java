@@ -1,6 +1,6 @@
 package it.cope.thip.acquisti.ordineAC;
 
-import it.thera.thip.acquisti.ordineAC.OrdineAcquistoRigaPrm;
+import it.thera.thip.acquisti.ordineAC.OrdineAcquistoRigaPrm; //72801
 
 /**
  * <p>
@@ -17,6 +17,7 @@ import it.thera.thip.acquisti.ordineAC.OrdineAcquistoRigaPrm;
 
 public class YOrdineAcquistoRigaPrm extends OrdineAcquistoRigaPrm {
 
+    //72801 <
     private boolean iPrezzoSpeciale = false;
 
     public boolean getPrezzoSpeciale() {
@@ -27,4 +28,5 @@ public class YOrdineAcquistoRigaPrm extends OrdineAcquistoRigaPrm {
         iPrezzoSpeciale = prezzoSpeciale;
         setDirty();
     }
+    //72801 >
 }

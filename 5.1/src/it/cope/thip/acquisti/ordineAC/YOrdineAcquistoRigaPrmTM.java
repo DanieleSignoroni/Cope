@@ -1,9 +1,11 @@
 package it.cope.thip.acquisti.ordineAC;
 
-import java.sql.SQLException;
+import java.sql.SQLException; //72801
 
+//72801 <
 import com.thera.thermfw.base.SystemParam;
 import it.thera.thip.acquisti.ordineAC.OrdineAcquistoRigaPrmTM;
+//72801 >
 
 /**
  * Gestisce la persistenza dell'indicatore di prezzo speciale sulla riga primaria.
@@ -20,6 +22,7 @@ import it.thera.thip.acquisti.ordineAC.OrdineAcquistoRigaPrmTM;
  */
 public class YOrdineAcquistoRigaPrmTM extends OrdineAcquistoRigaPrmTM {
 
+    //72801 <
     private static final String CLASS_NAME = "it.cope.thip.acquisti.ordineAC.YOrdineAcquistoRigaPrm";
     private static final String TABLE_NAME_EXT = SystemParam.getSchema("THIPPERS") + "YORDACQ_RIG_PRM";
     private static final String PREZZO_SPECIALE = "PREZZO_SPECIALE";
@@ -40,4 +43,5 @@ public class YOrdineAcquistoRigaPrmTM extends OrdineAcquistoRigaPrmTM {
         linkTable(TABLE_NAME_EXT);
         addAttributeOnTable("PrezzoSpeciale", PREZZO_SPECIALE, TABLE_NAME_EXT);
     }
+    //72801 >
 }

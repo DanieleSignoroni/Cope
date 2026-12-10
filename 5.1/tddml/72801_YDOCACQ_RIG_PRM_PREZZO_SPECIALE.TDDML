@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<!DOCTYPE TDDML SYSTEM "../fix/TDDML.dtd">
+<TDDML>
+  <AlterTable schema="THIPPERS" name="YDOCACQ_RIG_PRM_V01">
+    <AddColumn>
+      <Column name="PREZZO_SPECIALE" shortname="PREZZO_SPE" type="char" length="1" nullable="no" default="N"/>
+    </AddColumn>
+  </AlterTable>
+  <Grant schema="THIPPERS" name="YDOCACQ_RIG_PRM_V01"/>
+</TDDML>

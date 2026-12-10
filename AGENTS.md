@@ -23,6 +23,8 @@ Cliente Cope. Usa la skill `standard-panthera` per i meccanismi comuni Panthera/
 ## Table Manager e tabelle di estensione
 
 - Nei nuovi TM derivati usa `private static final String CLASS_NAME` con il nome qualificato del business object personalizzato e passalo a `setObjClassName(CLASS_NAME)`. Usa una stringa letterale quando il TM standard segue questa forma per evitare cicli di caricamento, come `OrdineAcquistoRigaPrmTM` in Panthera 5.2.0.
+- Quando aggiungi solo un campo a un TM esistente, conserva `CLASS_NAME` e la chiamata a `setObjClassName(...)` nella forma già presente.
+- Inizializza esplicitamente i nuovi attributi booleani Java alla dichiarazione, per esempio `private boolean iPrezzoSpeciale = false;`. Per gli attributi persistenti, usa il default richiesto dal dominio e mantienilo coerente con il default della colonna e del dizionario.
 - Per le nuove tabelle di estensione Cope ometti il suffisso di versione anche quando è presente nella tabella standard. La fix 72801 usa `YORDACQ_RIG_PRM` per estendere `ORDACQ_RIG_PRM_V01`.
 - Nei file `FILL_DATA` scrivi ciascun `INSERT ... SELECT` su una sola riga. Quando lo script deve poter essere rieseguito, usa `NOT EXISTS` sulla chiave completa della tabella di estensione per inserire solo le righe mancanti e conservare i valori già impostati.
 
@@ -58,4 +60,9 @@ Per una nuova classe usa una breve descrizione e l'intestazione Javadoc con azie
  */
 ```
 
-Per una fix su una classe esistente conserva la Javadoc, l'autore originale e lo storico. Aggiungi al blocco `Revisions` numero assegnato, data, `DSSOF3` e una breve descrizione. Per le fix numerate usa `// Fix <numero>` sugli import aggiunti e delimita i blocchi modificati con `// Fix <numero> inizio` e `// Fix <numero> fine`, secondo `standard-panthera`.
+Per una fix su una classe esistente conserva la Javadoc, l'autore originale e lo storico. Aggiungi al blocco `Revisions` numero assegnato, data, `DSSOF3` e una breve descrizione.
+
+Per marcare le modifiche Java usa il numero effettivo della fix al posto di `72XXX`.
+
+- Per una singola riga aggiunta o modificata, anche un import, aggiungi `//72XXX` in coda.
+- Per più righe consecutive, metti `//72XXX <` sulla riga prima del blocco e `//72XXX >` sulla riga dopo.
